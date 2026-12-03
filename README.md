@@ -15,9 +15,9 @@ Plain-language field guides to the politics of AI, by Kate Gage. Static site on 
    - A records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
    - CNAME for `www`: kategage.github.io
 3. Once the certificate is issued, tick "Enforce HTTPS" in Settings > Pages.
-4. Only after aifieldguides.org loads: copy the files in `_hgi-redirects/` over the matching folders in the Higher-Ground-Institute.github.io repo so the old higherground.institute URLs forward here. Point the aipoliticalfieldguide.org / .com forwards at https://aifieldguides.org/factions/.
+4. Done (Dec 3, 2026): the old higherground.institute URLs forward here, and the aipoliticalfieldguide.org / .com forwards point at https://aifieldguides.org/factions/.
 
-`_hgi-redirects/` starts with an underscore, so GitHub Pages does not publish it.
+The Higher-Ground-Institute.github.io repo now holds only redirect stubs for these guides: `/aipoliticalfieldguide/` and `/fieldguide/` go to `/factions/`, and `/PhilanthropyFieldGuide/` goes to `/philanthropy/`. Never edit the guides there; this repo is the only source.
 
 ## Brand
 Colors follow the CIL palette (no CIL name or logo). Deep green #003A40 is the ink, red #F9423A the accent (text-safe #C42A22 on light), on a warm paper #FBF8F3. Secondary accents: purple #7474C1, teal #00968F, yellow #F0B323, peach #FF8D6D. Faction and camp colors in the guides are data colors and stay separate.

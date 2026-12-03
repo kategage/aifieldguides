@@ -93,9 +93,11 @@ section.guides .wrap{padding-block:80px 96px;display:flex;flex-direction:column;
 section.who .scale{border-color:#F4EFE7;background:linear-gradient(90deg,#F4EFE7 0 25%,transparent 25% 50%,#F4EFE7 50% 75%,transparent 75%)}
 .sec-head p{color:var(--muted);max-width:440px}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:24px}
+@media (min-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .card{--accent:var(--yellow);display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--accent);border-radius:8px;transition:transform .25s ease,box-shadow .25s ease}
 .card:nth-child(2){--accent:var(--red)}
-.card:nth-child(3){--accent:var(--purple)}
+.card:nth-child(3){--accent:var(--teal)}
+.card.soon{--accent:var(--purple)}
 .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -18px rgba(0,58,64,.45)}
 .card .tab{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:20px 26px 0;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .card .body{padding:16px 26px 28px;display:flex;flex-direction:column;gap:14px;flex-grow:1}
@@ -195,8 +197,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a class="go" href="/philanthropy/">Open the philanthropy guide</a>
         </div>
       </article>
+      <article class="card">
+        <div class="tab"><span>Guide 03</span><span>Elections</span></div>
+        <div class="body">
+          <p class="big">$72.3M<small>spent</small></p>
+          <h3>What AI Money Bought in the 2026 Midterms</h3>
+          <p>The first general-election test for AI political money. Who spent, which factions were behind it, and how every race with significant AI money turned out.</p>
+          <a class="go" href="/midterms-2026/">Open the midterms guide</a>
+        </div>
+      </article>
       <article class="card soon">
-        <div class="tab"><span>Guide 03</span><span>In progress</span></div>
+        <div class="tab"><span>Guide 04</span><span>In progress</span></div>
         <div class="body">
           <p class="big">Next</p>
           <h3>More guides are on the way</h3>
@@ -238,7 +249,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <footer>
   <div class="wrap">
     <p class="fine">aifieldguides.org © 2026</p>
-    <nav aria-label="Footer"><a href="/factions/">Factions</a><a href="/philanthropy/">Philanthropy</a><a href="https://kategage.substack.com">Substack</a></nav>
+    <nav aria-label="Footer"><a href="/factions/">Factions</a><a href="/midterms-2026/">2026 Midterms</a><a href="/philanthropy/">Philanthropy</a><a href="https://kategage.substack.com">Substack</a></nav>
   </div>
 </footer>
 </body>

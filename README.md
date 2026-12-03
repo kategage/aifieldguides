@@ -5,6 +5,7 @@ Plain-language field guides to the politics of AI, by Kate Gage. Static site on 
 ## Pages
 - `/` landing page
 - `/factions/` The AI Factions: A Political Field Guide
+- `/midterms-2026/` What AI Money Bought in the 2026 Midterms
 - `/philanthropy/` AI Philanthropy Field Guide
 - `/aipoliticalfieldguide/`, `/PhilanthropyFieldGuide/`, `/fieldguide/` redirect old paths to the new ones
 
